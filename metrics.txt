@@ -1,0 +1,13 @@
+CNN Results for Concrete Crack Classification
+==================================================
+
+Training Accuracy: 0.996857
+Test Accuracy:     0.995167
+
+Training Confusion Matrix:
+[[13967    33]
+ [   55 13945]]
+
+Test Confusion Matrix:
+[[2986   14]
+ [  15 2985]]
